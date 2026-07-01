@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Оформлення замовлення</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Підключення стилів -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/form.css">
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header class="header">
+        <div class="logo">TechShop</div>
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="index.html">Каталог</a></li>
+                <li><a href="checkout.html" class="active">Оформлення замовлення</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <button type="button" class="btn btn-cart">Кошик (0)</button>
+        </div>
+    </header>
+
+    <!-- Основний контент сторінки замовлення -->
+    <main class="form-container">
+        <h2 class="page-title">Оформлення замовлення</h2>
+        
+        <form action="#" method="POST" class="checkout-form">
+            
+            <!-- Блок 1: Особисті дані -->
+            <fieldset>
+                <legend>1. Особисті дані</legend>
+                
+                <div class="form-group">
+                    <label for="fullName">ПІБ (повністю):</label>
+                    <input 
+                        type="text" 
+                        id="fullName" 
+                        name="fullName" 
+                        required 
+                        minlength="6"
+                        placeholder="Іванов Іван Іванович"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Електронна пошта (Email):</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        required 
+                        placeholder="example@domain.com"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Номер телефону:</label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        pattern="[\+]\d{12}" 
+                        placeholder="+380991234567" 
+                        required 
+                        title="Формат: +380XXXXXXXXX (знак плюс та 12 цифр)"
+                    >
+                </div>
+            </fieldset>
+
+            <!-- Блок 2: Деталі доставки -->
+            <fieldset>
+                <legend>2. Спосіб доставки</legend>
+                
+                <div class="radio-group">
+                    <div class="form-radio">
+                        <input 
+                            type="radio" 
+                            id="deliveryNova" 
+                            name="delivery" 
+                            value="nova_poshta" 
+                            checked
+                        >
+                        <label for="deliveryNova">Нова Пошта (у відділення)</label>
+                    </div>
+                    
+                    <div class="form-radio">
+                        <input 
+                            type="radio" 
+                            id="deliveryCourier" 
+                            name="delivery" 
+                            value="courier"
+                        >
+                        <label for="deliveryCourier">Адресна доставка кур'єром</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="city">Ваше місто:</label>
+                    <select id="city" name="city">
+                        <option value="kyiv">Київ</option>
+                        <option value="lviv">Львів</option>
+                        <option value="odesa">Одеса</option>
+                        <option value="kharkiv">Харків</option>
+                        <option value="dnipro">Дніпро</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- Блок 3: Коментар та згода -->
+            <fieldset>
+                <legend>3. Додатково</legend>
+                
+                <div class="form-group">
+                    <label for="comment">Коментар до замовлення:</label>
+                    <textarea 
+                        id="comment" 
+                        name="comment" 
+                        rows="4" 
+                        placeholder="Вкажіть номер відділення або побажання щодо доставки..."
+                    ></textarea>
+                </div>
+
+                <div class="form-checkbox">
+                    <input 
+                        type="checkbox" 
+                        id="agreement" 
+                        name="agreement" 
+                        required
+                    >
+                    <label for="agreement">Я погоджуюсь з правилами магазину та обробкою персональних даних</label>
+                </div>
+            </fieldset>
+
+            <!-- Фінальна кнопка відправки -->
+            <button type="submit" class="btn btn-submit">Підтвердити замовлення</button>
+        </form>
+    </main>
+
+    <!-- Підвал сайту -->
+    <footer class="footer">
+        <p>&copy; 2026 TechShop. Лабораторна робота №6. Всі права захищені.</p>
+    </footer>
+
+</body>
+</html>
