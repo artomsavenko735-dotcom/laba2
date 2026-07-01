@@ -4,66 +4,106 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechShop - Магазин гаджетів</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Підключення стилів -->
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>TechShop</h1>
-        <nav>
-            <ul>
+    <!-- Шапка сайту (Flex-контейнер з 3 блоками) -->
+    <header class="header">
+        <div class="logo">TechShop</div>
+        
+        <nav class="main-nav">
+            <ul class="nav-list">
                 <li><a href="#">Головна</a></li>
-                <li><a href="#">Товари</a></li>
+                <li><a href="#">Каталог</a></li>
                 <li><a href="#">Про нас</a></li>
                 <li><a href="#">Контакти</a></li>
-                <li><a href="#">Кошик</a></li>
             </ul>
         </nav>
+
+        <div class="user-actions">
+            <button type="button" class="btn btn-cart">Кошик (0)</button>
+        </div>
     </header>
 
+    <!-- Головний контент -->
     <main>
-        <section>
+        <!-- Баннер / Герой сторінки -->
+        <section class="hero">
             <h2>Новинки 2026</h2>
             <p>Відкрийте для себе найсучасніші гаджети цього сезону за найкращими цінами.</p>
-            <a href="#">Дивитися каталог</a>
+            <a href="#" class="btn">Дивитися каталог</a>
         </section>
 
-        <section>
+        <!-- Каталог товарів -->
+        <section class="products-section">
             <h2>Популярні товари</h2>
 
-            <article>
-                <img src="https://via.placeholder.com/150" alt="Смартфон TechX Pro">
-                <h3>Смартфон TechX Pro</h3>
-                <p>Флагманський смартфон із неймовірною камерою та потужним процесором.</p>
-                <p><strong>29 999 грн</strong></p>
-                <button type="button">Купити</button>
-            </article>
+            <!-- Контейнер-сітка для карток -->
+            <div class="products-grid">
 
-            <article>
-                <img src="https://via.placeholder.com/150" alt="Бездротові навушники SoundAir">
-                <h3>Бездротові навушники SoundAir</h3>
-                <p>Чистий звук та активне шумозаглушення для вашого комфорту.</p>
-                <p><strong>4 500 грн</strong></p>
-                <button type="button">Купити</button>
-            </article>
+                <!-- Картка товару 1 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Смартфон TechX Pro" class="product-img">
+                    <h3 class="product-title">Смартфон TechX Pro</h3>
+                    <p class="product-desc">Флагманський смартфон із неймовірною 4K камерою, потужним процесором та екраном 144 Гц.</p>
+                    <span class="product-price">29 999 грн</span>
+                    <button type="button" class="btn btn-buy">Купити</button>
+                </div>
+
+                <!-- Картка товару 2 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Навушники SoundAir" class="product-img">
+                    <h3 class="product-title">Бездротові навушники SoundAir</h3>
+                    <p class="product-desc">Чистий студійний звук, адаптивне активне шумозаглушення та до 40 годин автономної роботи.</p>
+                    <span class="product-price">4 500 грн</span>
+                    <button type="button" class="btn btn-buy">Купити</button>
+                </div>
+
+                <!-- Картка товару 3 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Розумний годинник FitTrack" class="product-img">
+                    <h3 class="product-title">Розумний годинник FitTrack</h3>
+                    <p class="product-desc">Моніторинг здоров'я 24/7 та вологозахист.</p>
+                    <span class="product-price">6 200 грн</span>
+                    <button type="button" class="btn btn-buy">Купити</button>
+                </div>
+
+                <!-- Картка товару 4 -->
+                <div class="product-card">
+                    <img src="https://andro-news.com/images/content/Planshet_Lenovo_Tab_P12_Pro.jpg" alt="Планшет TabStream" class="product-img">
+                    <h3 class="product-title">Планшет TabStream 11</h3>
+                    <p class="product-desc">Ідеальний пристрій для роботи, навчання та перегляду улюблених фільмів у високій роздільній здатності.</p>
+                    <span class="product-price">18 900 грн</span>
+                    <button type="button" class="btn btn-buy">Купити</button>
+                </div>
+
+            </div>
         </section>
     </main>
 
+    <!-- Підвал сайту -->
     <footer>
-        <div>
-            <h3>Контакти</h3>
-            <p>Телефон: +38 (000) 123-45-67</p>
-            <p>Email: info@techshop.com</p>
+        <div class="footer-container">
+            <div>
+                <h3>Контакти</h3>
+                <p>Телефон: +380 (66) 003-31-53</p>
+                <p>Email: info@techshop.com</p>
+            </div>
+            <div>
+                <h3>Підпишіться на розсилку</h3>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Ваш email" required>
+                    <button type="submit" class="btn">Підписатися</button>
+                </form>
+            </div>
         </div>
-
-        <div>
-            <h3>Підпишіться на розсилку</h3>
-            <form>
-                <input type="email" placeholder="Ваш email" required>
-                <button type="submit">Підписатися</button>
-            </form>
-        </div>
-
-        <p>&copy; 2026 TechShop. Всі права захищені.</p>
+        <p class="copyright">&copy; 2026 TechShop. Всі права захищені.</p>
     </footer>
 
 </body>
